@@ -298,7 +298,7 @@ function App() {
               <li><span aria-hidden="true">🍓</span> Baby Essentials</li>
               <li><span aria-hidden="true">🍓</span> EQ diaper pants XL</li>
               <li><span aria-hidden="true">🍓</span> EQ Wipes</li>
-              <li><span aria-hidden="true">🍓</span> Neutral clothes for 1-2 years old</li>
+              <li><span aria-hidden="true">🍓</span> Baby Clothes</li>
               <li><span aria-hidden="true">🍓</span> Educational toys</li>
               <li><span aria-hidden="true">🍓</span> Monetary gift for Xienna's savings</li>
             </ul>
